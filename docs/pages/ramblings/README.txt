@@ -18,7 +18,7 @@ Alright, now for the actual work.
 USING MARKDOWN------
 post.md and post.json are the main course. A full post should ideally be possible with nothing but these.
 post.json contains stuff like version history and titles.
-post.md is a standard AsciiDoc file, but with a few modifications and mandatory formatting fragments.
+post.md is a standard markdown file, but with a few modifications and mandatory formatting fragments.
 
 First of all, the post's title and whatnot is some stuff you must put in post.json.
 {
@@ -35,6 +35,10 @@ All hyperlinks appeneded with an exclamation mark will open in a new tab.
 
 There are cutsom HTML tags. I went through hell and back for these.
     - <wavy distance? time?> --> Creates wavy text, like in UNDERTALE. Every single character within a wavy tag is surrounded by a <span>. There are two properties: 'distance', and 'time'. 'time' is how long it takes for one cycle. 'distance' is how far the text in question goes. By default, time="1s" and distance=".09rem". Other attributes SHOULD be preserved, and if they aren't, then パコちゃん has a lot of work to do.
+
+
+You want furigana support, right?
+Instead of using HTML's markup, which sucks because it's hard to use, you can instead take a page from r/Japanese. The markdown can be done similarly to r/Japanese, but can then be compiled into regular HTML.
 
 
 
